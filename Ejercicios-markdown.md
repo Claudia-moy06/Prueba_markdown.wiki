@@ -12,10 +12,10 @@
 2. tareas
 
 - [x] Tarea completada :tada:
-- [] Tarea pendiente
+- [ ] Tarea pendiente
 
 - [x] Base Datos
-- [] Diagrama Casos Uso
+- [ ] Diagrama Casos Uso
 
 3. Emoji
 
