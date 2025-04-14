@@ -39,7 +39,26 @@
 >[!CAUTION]
 > Consecuencias potenciales negativas de una acción.
 
+4. Código java
 
+```java
+public class EstructuraRepetitivaFor1 {
+    public static void main(String[] ar) {
+        int f;
+        for(f=1;f<=100;f++) {
+            System.out.print(f);
+            System.out.print("-");
+        }
+    }
+}
+
+```javascript
+   let vec = new Array(10);
+        for (let f = 0; f < vec.length; f++) {
+            vec[f] = parseInt(Math.random() * 1001);
+        }
+        let cadena = vec.toString();
+        document.write(cadena);
 
 
 
